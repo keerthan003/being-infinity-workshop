@@ -1,19 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="index.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile</title>
+  <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <div>
-    <img src="john.png" alt="UserImage" id="user-image">
-    <h5 id="user-name">John Depp</h5>
-    <p id="user-gender">Male</p>
-    <button>Toggle User</button><br><br>
-    <button>Random User</button>
-    <script src="index.js"></script>
+    <div id = "navbar">
+        <a href="/" target="_blank">Home</a>
+        <a href="leetcode-stats.html" target="_blank">Leetcode</a>
+        <a href="codeforces-stats.html" target="_blank">CodeForces</a>
+        <a href="ask-gemini.html" target="_blank">Gemini</a>
+        <a href="manage-users.html" target="_blank">Manage</a>
+        <a href="quip-posts.html" target="_blank">Posts</a>
+       
     </div>
+  <div id="card">
+    <img src="john.png" alt="Profile Picture" id="user-image">
+    <h5 id="user-name">John Doe</h5>
+    <p id="user-gender">Male</p>
+    <button onclick="toggleUser()">Toggle User</button>
+    <br>
+    <br>
+    <button onclick="randomUser()">Random User</button>
+  </div>
+  <script src="index.js"></script>
 </body>
 </html>
